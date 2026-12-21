@@ -14,3 +14,7 @@ A professional Student Management System.
 ## Project Status
 
 Currently in development.
+
+## Development Notes
+
+Project setup is in progress.
